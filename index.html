@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Tool - Your All-in-One Toolkit</title>
+    <meta name="description" content="A collection of web-based utilities including Character Counter, Frontend Editor, Percentage Calculator, and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Effects -->
+    <div class="bg-gradient"></div>
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+    <div class="particles-container" id="particles"></div>
+    <div class="cursor-spotlight"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Universal<span class="logo-accent">Tool</span></a>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#tools" class="nav-link">Tools</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        <div class="mobile-menu">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#tools" class="mobile-link">Tools</a>
+            <a href="#about" class="mobile-link">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title glitch" data-text="Universal Tool">Universal Tool</h1>
+            <p class="hero-subtitle" id="typewriter"></p>
+            <a href="#tools" class="cta-button">Explore Tools</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="text-gradient">Toolkit</span></h2>
+            <div class="tools-grid">
+                <!-- Tool 1: Character Counter -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-text-height"></i></div>
+                        <h3 class="tool-title">Character Counter</h3>
+                        <p class="tool-desc">Analyze your text with character, word, and line counts instantly.</p>
+                        <a href="/tools/character-counter/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 2: Frontend Editor -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="tool-title">Frontend Editor</h3>
+                        <p class="tool-desc">Live HTML, CSS, and JavaScript code playground for rapid prototyping.</p>
+                        <a href="/tools/frontend-editor/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 3: Percentage Calculator -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-percentage"></i></div>
+                        <h3 class="tool-title">Percentage Calculator</h3>
+                        <p class="tool-desc">Calculate percentages, increases, and decreases effortlessly.</p>
+                        <a href="/tools/percentage-calculator/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 4: QR Code Generator -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-qrcode"></i></div>
+                        <h3 class="tool-title">QR Generator</h3>
+                        <p class="tool-desc">Generate custom QR codes from text, URLs, or contact info.</p>
+                        <a href="/tools/qr-generator/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 5: Timezone Converter -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-clock"></i></div>
+                        <h3 class="tool-title">Timezone Converter</h3>
+                        <p class="tool-desc">Convert times between different timezones across the globe.</p>
+                        <a href="/tools/timezone-converter/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 6: Typing Speed Test -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-keyboard"></i></div>
+                        <h3 class="tool-title">Typing Speed Test</h3>
+                        <p class="tool-desc">Measure your WPM and accuracy with our typing challenges.</p>
+                        <a href="/tools/typing-test/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+
+                <!-- Tool 7: Unit Converter -->
+                <div class="tool-card" data-tilt>
+                    <div class="card-content">
+                        <div class="tool-icon"><i class="fas fa-ruler-combined"></i></div>
+                        <h3 class="tool-title">Unit Converter</h3>
+                        <p class="tool-desc">Convert between various measurement units with precision.</p>
+                        <a href="/tools/unit-converter/" class="tool-btn">Launch Tool</a>
+                    </div>
+                    <div class="card-border"></div>
+                    <div class="card-shimmer"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <p>&copy; <span id="year"></span> Universal Tool. Made by ShifoSan.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
